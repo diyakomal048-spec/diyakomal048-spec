@@ -6,8 +6,8 @@ I am also a traditional & digital artist! Check out my art here: @diyasketches
 
 Socials:
 
-Instagram (Main): @diya_komali
-Instagram (art account): @diyasketches
+Instagram (Main): @diya_komali \n
+Instagram (art account): @diyasketches \n
 Linkedin: www.linkedin.com/in/diya-komali-137a90342
 
 Pronouns: she/her
